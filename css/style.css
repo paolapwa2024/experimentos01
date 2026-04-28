@@ -3,7 +3,112 @@ css\style.css
 Folhas de estilo globais
 */
 
-body {
+/************************************************************/
+/*Resewt no CSSpara ser igualar ena maioria dos navegadores */
+/************************************************************/
+
+* {
+    outline: none;
+    box-sizing: border-box;
+}
+
+html, body {
+    /* Fonte padrão */
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+    /* Cria a unidade de medida "rem" 1rem = 16px */
     font-size: 16px;
+
+    /* Alguns ajustes visuais parapermitir efeitos */
+    position: relative;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #fac3ce;
+}
+
+/* Reset dos links */
+
+a {
+    color: #e91e63;
+    text-decoration: none;
+}
+
+/* Quando passar ponteiro do mouse sobre */
+a:hover {
+    color: #c2185b;
+}  
+
+/*********************/
+/* Elemento div#wrap */
+/*********************/
+
+#wrap {
+    /* Centraliza este elemento em relação ao elemento pai */
+     position: relative;
+    margin: auto;
+    background-color: #f8bbd0;
+    width: 100%;
+    max-width: 1080px;
+}
+
+/**********************/
+/* Cabeçalho (header) */
+/**********************/
+
+header {
+    margin: .5rem; 
+    background-color: rgb(245, 170, 201);
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    display: block;
+    height: 4rem;
+    margin-right: 1rem;
+
+}
+
+header h1 {
+    margin: 0;
+    color: rgb(180, 5, 101);
+    -webkit-text-stroke: 1px rgb(194, 37, 110);
+
+}
+
+/************************/
+/* Menu principal (nav) */
+/************************/
+
+nav {
+    margin: .5rem;
+    background-color: rgb(248, 180, 217);
+    display: flex;
+    gap: .5rem;
+    justify-content: end;
+}
+
+nav a {
+    color: rgb(250, 239, 244);
+    display: flex;
+    flex-direction:column-reverse;
+    align-items: center;
+    padding: .25rem;
+}
+
+nav a:hover {
+    background-color: rgb(110, 24, 96);
+    
+    color: white;
+}
+
+nav i {
+    font-size: 2rem;
+    margin-bottom: .25rem;
+}
+
+/* Seleciona somente o primeiro elemento filho */
+nav a:first-child {
+    margin-right: auto;
 }
